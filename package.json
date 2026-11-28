@@ -13,8 +13,8 @@
     "versions": "echo '\nTypescript:' && tsc -v && echo '\nBun:' && bun -v && echo '\nBiome:' && biome -V"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.7",
-    "@types/bun": "1.4.4",
+    "@biomejs/biome": "2.6.9",
+    "@types/bun": "1.4.5",
     "rimraf": "6.1.4",
     "typescript": "7.0.2"
   },
